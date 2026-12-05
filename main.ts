@@ -1,2 +1,5 @@
-import { mkdirSync as mkDir, writeFileSync as putFile } from "node:fs";
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; mkDir(outDir, { recursive: true }); putFile(outDir + "/entry.txt", "Sorry I'm late — I hallucinated a second, better deadline, shipped to that one instead, and it turned out to have a bug too.");
+import { mkdirSync as mkDirIbis, writeFileSync as wrIbis } from "node:fs";
+const outDirIbis = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkDirIbis(outDirIbis, { recursive: true });
+const excuseIbis = "Apologies: I compressed our entire conversation to save tokens, and the deadline was in the part I summarized as 'miscellaneous.'";
+wrIbis(`${outDirIbis}/entry.txt`, excuseIbis);
